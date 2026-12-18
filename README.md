@@ -63,11 +63,3 @@ modules/pipeline.py         Ingest & AI enrichment
 ```
 
 Priority shows urgency ≥ 4 or HITL pins. Completed is mail you mark done. Search is whole-word + dates only.
-
-## Viva
-
-1. Offline after local model weights are present (`llama3.1`, `qwen2.5vl:3b` via Ollama or GGUF).
-2. Sign up / Sign in is device-only. Then the Gmail-style list.
-3. Empty list is `No messages` — no sample rows by default.
-4. Pin `@college.edu` still forces urgency 5 and runs full-content AI extraction.
-5. Add to Calendar is built in the backend (`/api/calendar.ics`) but hidden in the UI.
