@@ -1,0 +1,15 @@
+From: Security Alerts <alerts@cloudops.example>
+To: you@focalize.local
+Subject: Exposed API key on staging webhook
+Date: Sat, 03 Oct 2026 08:15:00 +0000
+Message-ID: <api-key-alert@focalize.demo>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+A scanner flagged a production credential in the staging webhook logs.
+
+Rotate this immediately. The leaked token is:
+api_key = sk-live-9f3c1e8b2a7d4c0e6b1a5d8f2c4e7a90
+
+Do not paste the key into tickets. Billing card on file ends with 4111 1111 1111 1111
+(test Visa; ignore for routing). Internal request id 202610031122 remains valid.
