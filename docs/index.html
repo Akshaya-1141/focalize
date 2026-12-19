@@ -204,21 +204,6 @@
       font-size: 12.5px;
       color: var(--muted);
     }
-    .copy-hash {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255,255,255,0.04);
-      border: 1px solid var(--border);
-      color: var(--text-2);
-      padding: 4px 10px;
-      border-radius: 8px;
-      font-family: var(--mono);
-      font-size: 12px;
-      cursor: pointer;
-      transition: border-color 0.15s ease;
-    }
-    .copy-hash:hover { border-color: var(--accent-2); color: #fff; }
 
     /* Interactive Demo Window (Cursor / Linear Hero Showcase) */
     .showcase {
@@ -509,11 +494,6 @@
         <span>189.8 MB installer zip</span>
         <span>·</span>
         <span>Windows 10 / 11 (x64)</span>
-        <span>·</span>
-        <button class="copy-hash" id="copyHashBtn" type="button" title="Copy full SHA-256 checksum">
-          SHA-256: 662E2A...403EFD1
-          <span id="copyState" style="color:#34d399;">Copy</span>
-        </button>
       </div>
 
       <!-- Interactive Showcase -->
@@ -630,19 +610,6 @@
   </main>
 
   <script>
-    const SHA256 = "662E2A1250D191DA82127B2E7DC2D7F2FC8E0B5CC4A618A3C2BE8C23A403EFD1";
-    const copyBtn = document.getElementById("copyHashBtn");
-    const copyState = document.getElementById("copyState");
-    copyBtn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(SHA256);
-        copyState.textContent = "Copied ✓";
-        setTimeout(() => { copyState.textContent = "Copy"; }, 1800);
-      } catch {
-        prompt("SHA-256 Checksum:", SHA256);
-      }
-    });
-
     const SAMPLES = {
       bank: {
         meta: "PDF Unlocked Locally · Card Masked",
